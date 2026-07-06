@@ -1,0 +1,17 @@
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\bin\Debug\net10.0\SmartInventory.Infrastructure.deps.json
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\bin\Debug\net10.0\SmartInventory.Infrastructure.dll
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\bin\Debug\net10.0\SmartInventory.Infrastructure.pdb
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\bin\Debug\net10.0\SmartInventory.Application.dll
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\bin\Debug\net10.0\SmartInventory.Domain.dll
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\bin\Debug\net10.0\SmartInventory.Application.pdb
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\bin\Debug\net10.0\SmartInventory.Domain.pdb
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\obj\Debug\net10.0\SmartInventory.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\obj\Debug\net10.0\SmartInventory.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\obj\Debug\net10.0\SmartInventory.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\obj\Debug\net10.0\SmartInventory.Infrastructure.AssemblyInfo.cs
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\obj\Debug\net10.0\SmartInventory.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\obj\Debug\net10.0\SmartInv.9EF9939F.Up2Date
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\obj\Debug\net10.0\SmartInventory.Infrastructure.dll
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\obj\Debug\net10.0\refint\SmartInventory.Infrastructure.dll
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\obj\Debug\net10.0\SmartInventory.Infrastructure.pdb
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Infrastructure\obj\Debug\net10.0\ref\SmartInventory.Infrastructure.dll

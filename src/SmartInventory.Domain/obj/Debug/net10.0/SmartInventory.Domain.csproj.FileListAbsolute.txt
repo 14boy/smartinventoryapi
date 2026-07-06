@@ -1,0 +1,11 @@
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Domain\bin\Debug\net10.0\SmartInventory.Domain.deps.json
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Domain\bin\Debug\net10.0\SmartInventory.Domain.dll
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Domain\bin\Debug\net10.0\SmartInventory.Domain.pdb
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Domain\obj\Debug\net10.0\SmartInventory.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Domain\obj\Debug\net10.0\SmartInventory.Domain.AssemblyInfoInputs.cache
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Domain\obj\Debug\net10.0\SmartInventory.Domain.AssemblyInfo.cs
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Domain\obj\Debug\net10.0\SmartInventory.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Domain\obj\Debug\net10.0\SmartInventory.Domain.dll
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Domain\obj\Debug\net10.0\refint\SmartInventory.Domain.dll
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Domain\obj\Debug\net10.0\SmartInventory.Domain.pdb
+C:\Users\Ojo David\Documents\Codex\2026-06-30\v\outputs\smart-inventory-standard-api\src\SmartInventory.Domain\obj\Debug\net10.0\ref\SmartInventory.Domain.dll

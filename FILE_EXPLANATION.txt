@@ -1,0 +1,147 @@
+SMART INVENTORY STANDARD API - FILE EXPLANATION
+
+This project follows a controller-based MVC-style API structure:
+- Models: domain/data classes that describe the business objects.
+- Views: request and response DTOs used by API clients. In a Web API, these replace Razor UI views.
+- Controllers: classes that receive HTTP requests and perform CRUD operations.
+
+ROOT FILES
+
+SmartInventory.slnx
+The .NET solution file. It groups the Domain, Application, Infrastructure, API, and Tests projects.
+
+Dockerfile
+Builds and runs the ASP.NET Core API in a container.
+
+docker-compose.yml
+Starts the API and a SQL Server container. The current API uses in-memory repositories for easy testing, but the SQL Server connection string is ready for EF Core persistence.
+
+FILE_EXPLANATION.txt
+This guide. It explains the purpose of the important files and folders.
+
+src/SmartInventory.Domain
+Contains the Models. This project has no dependency on the API, Infrastructure, or database code.
+
+src/SmartInventory.Domain/Models/BaseEntity.cs
+Base class for all domain models. It contains Id, CreatedAt, UpdatedAt, and IsDeleted fields.
+
+src/SmartInventory.Domain/Models/Enums.cs
+Shared enums such as UserRole, StockMovementType, OrderStatus, PaymentProvider, and PaymentStatus.
+
+src/SmartInventory.Domain/Models/User.cs
+Models for users and refresh tokens. Supports authentication, role authorization, email verification, forgot password, and password reset workflows.
+
+src/SmartInventory.Domain/Models/Catalog.cs
+Models for products, categories, product images, SKU, barcode, prices, and reorder levels.
+
+src/SmartInventory.Domain/Models/Inventory.cs
+Models for warehouses, inventory quantities, stock in, stock out, and stock adjustment history.
+
+src/SmartInventory.Domain/Models/Sales.cs
+Models for customers, addresses, orders, and order items.
+
+src/SmartInventory.Domain/Models/Procurement.cs
+Models for suppliers, purchase orders, and payment records.
+
+src/SmartInventory.Application
+Contains application contracts. Controllers use these interfaces instead of depending directly on storage details.
+
+src/SmartInventory.Application/Interfaces/IRepository.cs
+Generic CRUD repository contract with GetAll, GetById, Add, Update, and Delete methods.
+
+src/SmartInventory.Application/Interfaces/IAuthServices.cs
+Contracts for password hashing and JWT/refresh token creation.
+
+src/SmartInventory.Infrastructure
+Contains service and repository implementations.
+
+src/SmartInventory.Infrastructure/Repositories/InMemoryRepository.cs
+Temporary repository implementation that supports CRUD without requiring SQL Server. Replace with EF Core repositories when adding real database persistence.
+
+src/SmartInventory.Infrastructure/Security/PasswordHasher.cs
+Hashes passwords using PBKDF2 and verifies passwords safely.
+
+src/SmartInventory.Infrastructure/Security/TokenService.cs
+Creates JWT access tokens and refresh tokens.
+
+src/SmartInventory.Infrastructure/DependencyInjection.cs
+Registers repositories and security services with ASP.NET Core dependency injection.
+
+src/SmartInventory.Api
+The web API project. It contains Views, Controllers, Middleware, Swagger setup, JWT setup, and rate limiting.
+
+src/SmartInventory.Api/Program.cs
+Application startup file. Registers controllers, Swagger, JWT authentication, role authorization, rate limiting, middleware, and dependency injection.
+
+src/SmartInventory.Api/appsettings.json
+Configuration for JWT and SQL Server connection string.
+
+src/SmartInventory.Api/Middleware/GlobalExceptionMiddleware.cs
+Catches unhandled exceptions and returns a consistent error response.
+
+src/SmartInventory.Api/Views/CommonViews.cs
+Shared API response DTOs.
+
+src/SmartInventory.Api/Views/AuthViews.cs
+DTOs for register, login, profile, change password, forgot password, and password reset.
+
+src/SmartInventory.Api/Views/CatalogViews.cs
+DTOs for product, category, and product image requests.
+
+src/SmartInventory.Api/Views/OperationsViews.cs
+DTOs for warehouses, inventory movements, customers, suppliers, orders, and payments.
+
+src/SmartInventory.Api/Controllers/CrudController.cs
+Reusable base controller that implements standard CRUD endpoints: GET all, GET by id, POST, PUT, and DELETE.
+
+src/SmartInventory.Api/Controllers/AuthController.cs
+Authentication controller. Handles register, login, email verification, forgot password, and password reset.
+
+src/SmartInventory.Api/Controllers/UsersController.cs
+User CRUD, user profile, and change password endpoints. Admin role is required for user CRUD.
+
+src/SmartInventory.Api/Controllers/ProductsController.cs
+Product CRUD endpoint controller.
+
+src/SmartInventory.Api/Controllers/CategoriesController.cs
+Category CRUD endpoint controller.
+
+src/SmartInventory.Api/Controllers/CustomersController.cs
+Customer CRUD endpoint controller.
+
+src/SmartInventory.Api/Controllers/SuppliersController.cs
+Supplier CRUD endpoint controller.
+
+src/SmartInventory.Api/Controllers/WarehousesController.cs
+Warehouse CRUD endpoint controller.
+
+src/SmartInventory.Api/Controllers/InventoryController.cs
+Inventory operations controller. Supports stock in, stock out, adjustment, inventory listing, and low-stock checks.
+
+src/SmartInventory.Api/Controllers/OrdersController.cs
+Order CRUD controller. Also supports order status updates, cancellation, order history shape, and invoice generation hook.
+
+src/SmartInventory.Api/Controllers/PaymentsController.cs
+Payment records CRUD controller. Designed for manual, Paystack, Flutterwave, and Stripe payment providers.
+
+src/SmartInventory.Api/Controllers/ReportsController.cs
+Dashboard, sales, inventory, PDF export hook, and Excel export hook endpoints.
+
+tests/SmartInventory.Tests
+Contains xUnit tests.
+
+tests/SmartInventory.Tests/PasswordHasherTests.cs
+Unit test proving password hashing and verification work.
+
+CRUD ENDPOINT PATTERN
+
+Most controllers follow this standard CRUD pattern:
+- GET /api/{controller}
+- GET /api/{controller}/{id}
+- POST /api/{controller}
+- PUT /api/{controller}/{id}
+- DELETE /api/{controller}/{id}
+
+Swagger UI is available at:
+http://localhost:{port}/swagger
+
